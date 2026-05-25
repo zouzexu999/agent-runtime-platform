@@ -1,0 +1,16 @@
+[
+  {
+    "order_id": "O1001",
+    "user_id": "u_001",
+    "status": "refund_pending",
+    "refund_days": 10,
+    "amount": 299.0
+  },
+  {
+    "order_id": "O1002",
+    "user_id": "u_002",
+    "status": "delivered",
+    "refund_days": 0,
+    "amount": 99.0
+  }
+]
